@@ -224,3 +224,4 @@ __marimo__/
 
 # Custom items not to be tracked
 clubdata.sql
+reload_db.sh
